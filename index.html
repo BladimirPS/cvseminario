@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="auto">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bladimir Pelico – Portafolio</title>
+  <meta name="description" content="Portafolio personal: proyectos, experiencia, habilidades y contacto." />
+  <meta property="og:title" content="Portafolio – Tu Nombre" />
+  <meta property="og:description" content="Explora mis proyectos y experiencia en desarrollo web." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://dummyimage.com/1200x630/111/fff&text=Portafolio" />
+  <meta name="theme-color" content="#0ea5e9" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css" />
+  
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <div class="logo" aria-hidden="true">💠</div>
+        <span> WBPS</span>
+      </div>
+      <nav aria-label="Principal">
+        <a href="#proyectos">Proyectos</a>
+        <a href="#experiencia">Experiencia</a>
+        <a href="#habilidades">Habilidades</a>
+        <a href="#contacto">Contacto</a>
+        <button id="themeBtn" class="btn ghost" title="Cambiar tema" aria-label="Cambiar tema">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          <span class="sr-only">Cambiar tema</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="card">
+        <span class="badge">Disponible para nuevos proyectos</span>
+        <h1>Hola, soy <span style="color:var(--brand)">Wilkerson Bladimir Pelico Sontay</span>.<br/>Construyo experiencias web limpias, rápidas y accesibles.</h1>
+        <p>Frontend Developer con foco en rendimiento, UX accesible y buenas prácticas. Me gusta transformar ideas en productos reales.</p>
+        <div class="chips" style="margin:16px 0 22px">
+          <span class="chip">HTML5</span>
+          <span class="chip">CSS / Tailwind</span>
+          <span class="chip">JavaScript / TypeScript</span>
+          <span class="chip">React / Next.js</span>
+          <span class="chip">Vite</span>
+          <span class="chip">Git / GitHub</span>
+        </div>
+        <div style="display:flex; gap:12px; flex-wrap:wrap">
+          <a class="btn" href="#proyectos">Ver proyectos</a>
+          
+        </div>
+      </div>
+      <div class="card">
+        <h2>Resumen</h2>
+        <p><strong>+3 años</strong> creando sitios y apps web. He trabajado con equipos multidisciplinarios, CI/CD y pruebas. Objetivo: escalar productos que la gente ame usar.</p>
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-top:10px">
+          <div class="mini card" style="padding:14px">
+            <div class="t">Core</div>
+            <p>React, Next.js, Vite, Node, REST/JSON.</p>
+          </div>
+          <div class="mini card" style="padding:14px">
+            <div class="t">UX/Perf</div>
+            <p>Accessibilidad (WCAG), Lighthouse 95+, SEO técnico.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="proyectos">
+      <h2>Proyectos destacados</h2>
+      <div class="grid cols-3">
+        <article class="project card">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=1400&auto=format&fit=crop" alt="Captura de un dashboard analítico"/>
+          <div class="meta">
+            <div>
+              <div class="title">Dashboard SaaS</div>
+              <p>React + Zustand + Chart.js. Dark mode y carga diferida.</p>
+            </div>
+            <div class="links">
+              <a class="btn ghost" href="#" target="_blank" rel="noopener">Demo</a>
+              <a class="btn" href="#" target="_blank" rel="noopener">Código</a>
+            </div>
+          </div>
+        </article>
+        <article class="project card">
+          <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=1400&auto=format&fit=crop" alt="Landing page minimalista"/>
+          <div class="meta">
+            <div>
+              <div class="title">Landing alta conversión</div>
+              <p>HTML + CSS + Alpine. 98/100 en Lighthouse.</p>
+            </div>
+            <div class="links">
+              <a class="btn ghost" href="#" target="_blank" rel="noopener">Demo</a>
+              <a class="btn" href="#" target="_blank" rel="noopener">Código</a>
+            </div>
+          </div>
+        </article>
+        <article class="project card">
+          <img src="https://images.unsplash.com/photo-1526378722484-bd91ca387e72?q=80&w=1400&auto=format&fit=crop" alt="Aplicación móvil PWA"/>
+          <div class="meta">
+            <div>
+              <div class="title">PWA E‑commerce</div>
+              <p>Next.js + IndexedDB + Offline. Add‑to‑Home‑Screen.</p>
+            </div>
+            <div class="links">
+              <a class="btn ghost" href="#" target="_blank" rel="noopener">Demo</a>
+              <a class="btn" href="#" target="_blank" rel="noopener">Código</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="experiencia">
+      <h2>Experiencia</h2>
+      <div class="timeline">
+        <div class="item">
+          <div class="t">Frontend Developer – Compañía SoftEdition <span style="color:var(--muted)">2023–2025</span></div>
+          <p>Implementación de diseño de componentes, SSR con Next.js, mejoras de rendimiento (-35% TTI).</p>
+        </div>
+        <div class="item">
+          <div class="t">Web Developer – Agencia WorldTrust <span style="color:var(--muted)">2021–2023</span></div>
+          <p>Desarrollo de landings y tiendas. Automatización con Netlify/Vercel.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="habilidades">
+      <h2>Habilidades</h2>
+      <div class="grid cols-2">
+        <div class="card">
+          <div class="t" style="font-weight:600">Técnicas</div>
+          <div class="chips" style="margin-top:8px">
+            <span class="chip">HTML5</span>
+            <span class="chip">CSS Modules</span>
+            <span class="chip">Tailwind</span>
+            <span class="chip">JavaScript</span>
+            <span class="chip">TypeScript</span>
+            <span class="chip">React</span>
+            <span class="chip">Next.js</span>
+            <span class="chip">Vite</span>
+            <span class="chip">Node</span>
+            <span class="chip">Git</span>
+          </div>
+        </div>
+        <div class="card">
+          <div class="t" style="font-weight:600">Herramientas & prácticas</div>
+          <ul>
+            <li>Accesibilidad (semántica, foco, contraste)</li>
+            <li>Pruebas básicas (Playwright/Jest)</li>
+            <li>CI/CD (GitHub Actions), bundling y análisis</li>
+            <li>SEO técnico: meta, OG, sitemap</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto">
+      <h2>Contacto</h2>
+      <p>¿Tienes un reto interesante? Hablemos.</p>
+      <form name="contact" method="POST" data-netlify="true" netlify-honeypot="_bot-field" class="card">
+        <input type="hidden" name="form-name" value="contact" />
+        <p class="sr-only"><label>Si eres humano deja esto vacío: <input name="_bot-field" /></label></p>
+        <div class="row">
+          <div>
+            <label class="sr-only" for="name">Nombre</label>
+            <input id="name" name="name" placeholder="Nombre" required />
+          </div>
+          <div>
+            <label class="sr-only" for="email">Email</label>
+            <input id="email" type="email" name="email" placeholder="Email" required />
+          </div>
+        </div>
+        <label class="sr-only" for="msg">Mensaje</label>
+        <textarea id="msg" name="message" placeholder="Cuéntame sobre tu proyecto…" required></textarea>
+        <div style="display:flex; gap:10px; align-items:center; justify-content:space-between">
+          <button class="btn" type="submit">Enviar</button>
+          <span style="font-size:12.5px; color:var(--muted)">También por <a href="mailto:tu@email.com">tu@email.com</a></span>
+        </div>
+      </form>
+    </section>
+
+    <footer>
+      <div class="container" style="display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap">
+        <div>© <span id="y"></span> Bladimir Pelico. Todos los derechos reservados. Hecho con cariño y buenas prácticas.</div>
+        <div>
+          <a class="nav" href="#" aria-label="GitHub" title="GitHub" style="margin-right:10px">GitHub</a>
+          <a class="nav" href="#" aria-label="LinkedIn" title="LinkedIn">LinkedIn</a>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite">Preferencia de tema guardada ✅</div>
+
+  <script src="script.js"></script>
+
+
+</body>
+</html>
